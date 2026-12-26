@@ -1,0 +1,5 @@
+# NEVER commit the Earth Engine service-account key
+*.json
+.env
+__pycache__/
+*.pyc
